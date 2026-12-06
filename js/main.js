@@ -228,7 +228,7 @@ const terrenos = [
       'Lote de 135 m²: $249,750 MXN',
       'Lote de 200 m²: $370,000 MXN',
       'Apartado: $2,000 MXN',
-      'Enganche: $18,000 MXN',
+      'Enganche: $20,000 MXN',
       'Mensualidad desde: $3,200 MXN',
       'Crédito a 72 meses',
       'Incluye postes y cableado eléctrico',
